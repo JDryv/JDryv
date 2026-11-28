@@ -1,4 +1,6 @@
-# Hi, I'm Jack 👋    
+# Hi, I'm Jack 🌉 Engineer who can also run the project  
+
+*8 years leading teams in Japan, now building LLM systems.*  
 
 ## 🔥 Highlights  
 
@@ -24,5 +26,8 @@
   <img src="toolbox.svg" alt="Tech stack: Code (Python, SQL); Solution Design (architecture, security, Terraform, Scrum); Cloud & Product Development (AWS, Azure, Google Cloud, Docker, FastAPI, Streamlit, GitHub Actions); ML & Evaluation (Scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, CNNs, LSTMs, time series, recommendation systems, evaluation); Spoken Languages (French native, English native, Japanese business); NLP & LLM (OpenAI, Anthropic, Gemini, prompt engineering, tool calling, agents, Huggingface, spaCy, fine-tuning, RAG, vLLM); Vision & Speech (OCR, Whisper, text-to-speech, Nova Sonic)" width="100%">
 </p>
 
-## Feel Free to Reach Out!  
+## 💌 Let's Build Something Together  
+
+Got an LLM project that needs solid engineering and someone to steer it? I'd love to hear about it.  
+
 [LinkedIn](https://www.linkedin.com/in/jack-dryvers) | [Email](mailto:j.dryvers@proton.me)  
