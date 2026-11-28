@@ -4,14 +4,10 @@
 
 ## 🔥 Highlights  
 
-- **🏷️ LLM product tagging (retail client, production):** Image and text tagging at ~6,000 async calls per run with exponential-backoff retries. Prompt iteration and result visualisation raised quality to **90%+ overall accuracy**. Embedding fine-tuning on a 175-product, 39-tag benchmark lifted F1 from **0.64 to 0.83**.  
-- **💬 Secure chatbot and CAD skills on AWS (telecom client):** ChatGPT-style chatbot with UI, BFF, file upload and Cognito login, built around skills-and-scripts design. Added CAD processing skills that run in sequence in the back end and update files from the user's prompt. Used AI for vulnerability detection. Reviewed and coordinated a junior engineer.  
-- **🖥️ Self-hosted LLM inference:** Qwen3.8-27B on one Azure A10 GPU with vLLM. Model choice and optimisation grew KV-cache capacity from **16,990 to 123,361 tokens**. Wrote the implementation guide and a known-limitations record.  
-- **🔎 RAG on Azure:** OCR of PDFs to Markdown with a vision model, blob-triggered Functions, Azure AI Search vector index and a FastAPI and Streamlit chat app. Compared Docling, PaddleOCR and Azure OpenAI for OCR.  
 - **🎙️ Hands-free voice assistant:** On-device wake phrase, then speech-to-speech with Amazon Nova Sonic on AgentCore. Terraform-managed Cognito, API Gateway, Lambda and KMS. Status reported as verified, not verified and not built.  
-- **🔬 OCR detector benchmark:** Wrote the decision record and a joint latency-and-quality acceptance gate first, then reported the result as measured: latency target not met, no detector passed the recall gate.  
-- **🧠 Word sense disambiguation (NLP):** LLM-based baselines that cut human annotator time by **80%+**, with 0.79 cluster accuracy on in-house data.  
-- **🏢 Tokyo Global Gateway (2018 - 2026):** Led 6 managers hiring and training 150 teachers a year across 2 Tokyo locations. Built semi-automated systems for 300 staff evaluations a year from ~10K applicants and 100K+ attendance rows.  
+- **🌐 Live screen translator:** Local OCR (PaddleOCR) and offline machine translation (argos-translate, CTranslate2) over a desktop screen capture.  
+- **🗂️ Deckgen:** LLM, text-to-speech and image pipeline that builds flashcards with Anki export, plus CEFR level classification with gpt-5 evaluated across three model sizes.  
+- **🖥️ Self-hosted LLM and RAG on Azure:** Qwen3.8-27B on one A10 GPU with vLLM (KV-cache capacity **16,990 to 123,361 tokens**), and OCR-to-Markdown RAG on Azure AI Search with a FastAPI and Streamlit chat app. Wrote the implementation guides and known-limitations records.  
 
 ## 🎓 Diplomas & Certifications  
 
