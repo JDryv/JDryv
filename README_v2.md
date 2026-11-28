@@ -1,8 +1,6 @@
-# Hi, I'm Jack <img src="flags.svg" height="24" alt="UK, France, Japan">
+# Hi, I'm Jack, AI Engineer <img src="flags.svg" height="24" alt="UK, France, Japan">  
 
-### AI Engineer  
-
-*Spec-driven, eval-driven LLM delivery · 8 years leading teams in Japan, now building LLM systems.*  
+*8 years leading teams in Japan, now building LLM systems with AI spec-driven, eval-driven workflows.*  
 
 ## 🔥 Highlights  
 
