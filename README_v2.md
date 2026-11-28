@@ -2,11 +2,15 @@
 
 *8 years leading teams in Japan, now building LLM systems with AI spec-driven, eval-driven workflows.*  
 
-## 🔥 Pending open source releases  
+## 🚀 Released  
+
+- **📰 [News-ai](https://github.com/JDryv/news-ai):** CrewAI multi-agent pipeline (curator, editor and research agents) that turns RSS feeds into a curated daily digest, one per editorial manifesto. Hybrid BM25, embedding and cross-encoder reranking flags duplicate stories, and a GitHub Actions cron runs it daily.  
+
+## 🔥 Pending releases  
 
 - **🎙️ PAS, Personal assistant:** On-device wake phrase, then speech-to-speech with Amazon Nova Sonic on AgentCore. Terraform-managed Cognito, API Gateway, Lambda and KMS. Status reported as verified, not verified and not built.  
 - **🌐 Live screen translator:** Local OCR (PaddleOCR) and offline machine translation (argos-translate, CTranslate2) over a desktop screen capture.  
-- **🗂️ Deckgen:** LLM, text-to-speech and image pipeline that builds flashcards and exports them to Anki, with CEFR level classification and themed decks within each level. All content is human validated and automatically rebuilt based on feedback.  
+- **🗂️ Deckgen:** LLM, text-to-speech and image pipeline that builds flashcards and exports them to Anki, with CEFR level classification and themed decks within each level. All content is human validated via GUI and automatically rebuilt based on feedback.  
 
 ## 🛠️ Tech Stack  
 
