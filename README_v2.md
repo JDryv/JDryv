@@ -9,6 +9,12 @@
 - **🗂️ Deckgen:** LLM, text-to-speech and image pipeline that builds flashcards with Anki export, plus CEFR level classification with gpt-5 evaluated across three model sizes.  
 - **🖥️ A10 VM:** LLM served on an Azure A10 GPU VM with vLLM, plus OCR-to-Markdown RAG on Azure AI Search with a FastAPI and Streamlit chat app. Documented with implementation guides and known-limitations records.  
 
+## 🛠️ Tech Stack  
+
+<p align="center">
+  <img src="toolbox.svg" alt="Tech stack: Code (Python, SQL); Solution Design (architecture, security, Terraform, Scrum); Cloud & Product Development (AWS, Azure, Google Cloud, Docker, FastAPI, Streamlit, GitHub Actions); ML & Evaluation (Scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, CNNs, LSTMs, time series, recommendation systems, evaluation); Spoken Languages (French native, English native, Japanese business); NLP & LLM (OpenAI, Anthropic, Gemini, prompt engineering, tool calling, agents, Huggingface, spaCy, fine-tuning, RAG, vLLM); Vision & Speech (OCR, Whisper, text-to-speech, Nova Sonic)" width="100%">
+</p>
+
 ## 🎓 Diplomas & Certifications  
 
 - **🏅 Anthropic Certifications** – CCAR-F, CCAR-P, CCAO-F, CCDV-F (Sep 2026 - Nov 2026)  
@@ -18,12 +24,6 @@
   - Python 🐍, SQL 📊, BigQuery, Pandas 🐼, NumPy, Matplotlib 📈, Scikit-learn, TensorFlow, Keras, Google Cloud Platform ☁️, Docker 🐳, Streamlit  
 - **🎓 Master’s in Microelectronic Systems and Architectures** – CPE Lyon, France (Sep 2013)  
 - **🎓 Bachelor’s in Electronics, Telecommunications, and Computer Science** – CPE Lyon, France (Sep 2010)  
-
-## 🛠️ Tech Stack  
-
-<p align="center">
-  <img src="toolbox.svg" alt="Tech stack: Code (Python, SQL); Solution Design (architecture, security, Terraform, Scrum); Cloud & Product Development (AWS, Azure, Google Cloud, Docker, FastAPI, Streamlit, GitHub Actions); ML & Evaluation (Scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, CNNs, LSTMs, time series, recommendation systems, evaluation); Spoken Languages (French native, English native, Japanese business); NLP & LLM (OpenAI, Anthropic, Gemini, prompt engineering, tool calling, agents, Huggingface, spaCy, fine-tuning, RAG, vLLM); Vision & Speech (OCR, Whisper, text-to-speech, Nova Sonic)" width="100%">
-</p>
 
 ## 💌 Let's Talk  
 
