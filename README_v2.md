@@ -6,7 +6,7 @@
 
 - **🎙️ PAS, Personal assistant:** On-device wake phrase, then speech-to-speech with Amazon Nova Sonic on AgentCore. Terraform-managed Cognito, API Gateway, Lambda and KMS. Status reported as verified, not verified and not built.  
 - **🌐 Live screen translator:** Local OCR (PaddleOCR) and offline machine translation (argos-translate, CTranslate2) over a desktop screen capture.  
-- **🗂️ Deckgen:** LLM, text-to-speech and image pipeline that builds flashcards with Anki export, with CEFR level classification and themed decks within each level. All content is human validated and automatically rebuilt based on feedback.  
+- **🗂️ Deckgen:** LLM, text-to-speech and image pipeline that builds flashcards and exports them to Anki, with CEFR level classification and themed decks within each level. All content is human validated and automatically rebuilt based on feedback.  
 
 ## 🛠️ Tech Stack  
 
