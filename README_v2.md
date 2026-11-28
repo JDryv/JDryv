@@ -4,11 +4,14 @@
 
 ## 🔥 Highlights  
 
-- **📩 Gibo (NLP):** Developed a message classifier using TF-IDF and active learning, achieving **80%+ accuracy** with minimal user input.  
-- **🛒 E-Commerce (Olist):** Built a model to predict trends and reduce losses using historical e-commerce data (2016-2018).  
-- **🖼️ Image Classification:** Experimented with PCA and CNN models to classify datasets (e.g., CIFAR, shapes, president faces).  
-- **📚 HelpMePublish:** Built a journal prediction tool using Transformers, embeddings, and cosine similarities.  
-- **🏢 Tokyo Global Gateway:** Managed and processed large datasets for recruitment, attendance tracking, and performance review.  
+- **🏷️ LLM product tagging (retail client, production):** Image and text tagging at ~6,000 async calls per run with exponential-backoff retries. Prompt iteration and result visualisation raised quality to **90%+ overall accuracy**. Embedding fine-tuning on a 175-product, 39-tag benchmark lifted F1 from **0.64 to 0.83**.  
+- **💬 Secure chatbot and CAD skills on AWS (telecom client):** ChatGPT-style chatbot with UI, BFF, file upload and Cognito login, built around skills-and-scripts design. Added CAD processing skills that run in sequence in the back end and update files from the user's prompt. Used AI for vulnerability detection. Reviewed and coordinated a junior engineer.  
+- **🖥️ Self-hosted LLM inference:** Qwen3.8-27B on one Azure A10 GPU with vLLM. Model choice and optimisation grew KV-cache capacity from **16,990 to 123,361 tokens**. Wrote the implementation guide and a known-limitations record.  
+- **🔎 RAG on Azure:** OCR of PDFs to Markdown with a vision model, blob-triggered Functions, Azure AI Search vector index and a FastAPI and Streamlit chat app. Compared Docling, PaddleOCR and Azure OpenAI for OCR.  
+- **🎙️ Hands-free voice assistant:** On-device wake phrase, then speech-to-speech with Amazon Nova Sonic on AgentCore. Terraform-managed Cognito, API Gateway, Lambda and KMS. Status reported as verified, not verified and not built.  
+- **🔬 OCR detector benchmark:** Wrote the decision record and a joint latency-and-quality acceptance gate first, then reported the result as measured: latency target not met, no detector passed the recall gate.  
+- **🧠 Word sense disambiguation (NLP):** LLM-based baselines that cut human annotator time by **80%+**, with 0.79 cluster accuracy on in-house data.  
+- **🏢 Tokyo Global Gateway (2018 - 2026):** Led 6 managers hiring and training 150 teachers a year across 2 Tokyo locations. Built semi-automated systems for 300 staff evaluations a year from ~10K applicants and 100K+ attendance rows.  
 
 ## 🎓 Diplomas & Certifications  
 
