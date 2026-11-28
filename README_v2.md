@@ -3,7 +3,7 @@
 ## 🧰 My Toolbox  
 
 <p align="center">
-  <img src="toolbox.svg" alt="Toolbox: Code (Python, SQL); ML & Evaluation (Scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, CNNs, LSTMs, ARIMA, Recommenders, Evaluation); NLP & LLM (OpenAI, Anthropic, Gemini, prompt engineering, tool calling, agents, Huggingface, spaCy, fine-tuning, RAG, vLLM); Vision & Speech (OCR, Whisper, text-to-speech, Nova Sonic); Solution Design (architecture, security, Terraform, Scrum); Cloud & Product Development (AWS, Azure, Google Cloud, Docker, FastAPI, Streamlit, GitHub Actions)" width="100%">
+  <img src="toolbox.svg" alt="Toolbox: Code (Python, SQL); ML & Evaluation (Scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, CNNs, LSTMs, time series, recommendation systems, Evaluation); NLP & LLM (OpenAI, Anthropic, Gemini, prompt engineering, tool calling, agents, Huggingface, spaCy, fine-tuning, RAG, vLLM); Vision & Speech (OCR, Whisper, text-to-speech, Nova Sonic); Solution Design (architecture, security, Terraform, Scrum); Cloud & Product Development (AWS, Azure, Google Cloud, Docker, FastAPI, Streamlit, GitHub Actions)" width="100%">
 </p>
 
 ## 🌍 Languages
