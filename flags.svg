@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 114 24" width="114" height="24" role="img" aria-label="Flags of the United Kingdom, France and Japan">
+  <defs>
+    <clipPath id="uk"><rect x="0" y="0" width="34" height="24" rx="3"/></clipPath>
+    <clipPath id="fr"><rect x="40" y="0" width="34" height="24" rx="3"/></clipPath>
+    <clipPath id="jp"><rect x="80" y="0" width="34" height="24" rx="3"/></clipPath>
+  </defs>
+  <!-- United Kingdom -->
+  <g clip-path="url(#uk)">
+    <rect width="34" height="24" fill="#012169"/>
+    <path d="M0 0L34 24M34 0L0 24" stroke="#fff" stroke-width="4.8"/>
+    <path d="M0 0L34 24M34 0L0 24" stroke="#c8102e" stroke-width="1.6"/>
+    <path d="M17 0V24M0 12H34" stroke="#fff" stroke-width="8"/>
+    <path d="M17 0V24M0 12H34" stroke="#c8102e" stroke-width="4.8"/>
+  </g>
+  <rect x="0.5" y="0.5" width="33" height="23" rx="2.5" fill="none" stroke="#d0d7de"/>
+  <!-- France -->
+  <g clip-path="url(#fr)">
+    <rect x="40" width="11.4" height="24" fill="#002395"/>
+    <rect x="51.3" width="11.4" height="24" fill="#fff"/>
+    <rect x="62.6" width="11.4" height="24" fill="#ed2939"/>
+  </g>
+  <rect x="40.5" y="0.5" width="33" height="23" rx="2.5" fill="none" stroke="#d0d7de"/>
+  <!-- Japan -->
+  <g clip-path="url(#jp)">
+    <rect x="80" width="34" height="24" fill="#fff"/>
+    <circle cx="97" cy="12" r="7" fill="#bc002d"/>
+  </g>
+  <rect x="80.5" y="0.5" width="33" height="23" rx="2.5" fill="none" stroke="#d0d7de"/>
+</svg>

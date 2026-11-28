@@ -1,6 +1,6 @@
-# Hi, I'm Jack <img src="bow.svg" height="48" alt="🙇🏻">
+# Hi, I'm Jack <img src="flags.svg" height="24" alt="UK, France, Japan">
 
-### Engineer who can also run the project  
+### AI Engineer · spec-driven, eval-driven LLM delivery  
 
 *8 years leading teams in Japan, now building LLM systems.*  
 
