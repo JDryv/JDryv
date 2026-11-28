@@ -7,7 +7,7 @@
 - **🎙️ Hands-free voice assistant:** On-device wake phrase, then speech-to-speech with Amazon Nova Sonic on AgentCore. Terraform-managed Cognito, API Gateway, Lambda and KMS. Status reported as verified, not verified and not built.  
 - **🌐 Live screen translator:** Local OCR (PaddleOCR) and offline machine translation (argos-translate, CTranslate2) over a desktop screen capture.  
 - **🗂️ Deckgen:** LLM, text-to-speech and image pipeline that builds flashcards with Anki export, plus CEFR level classification with gpt-5 evaluated across three model sizes.  
-- **🖥️ Self-hosted LLM and RAG on Azure:** Qwen3.8-27B on one A10 GPU with vLLM (KV-cache capacity **16,990 to 123,361 tokens**), and OCR-to-Markdown RAG on Azure AI Search with a FastAPI and Streamlit chat app. Wrote the implementation guides and known-limitations records.  
+- **🖥️ A10 VM:** LLM served on an Azure A10 GPU VM with vLLM, plus OCR-to-Markdown RAG on Azure AI Search with a FastAPI and Streamlit chat app. Documented with implementation guides and known-limitations records.  
 
 ## 🎓 Diplomas & Certifications  
 
@@ -25,8 +25,8 @@
   <img src="toolbox.svg" alt="Tech stack: Code (Python, SQL); Solution Design (architecture, security, Terraform, Scrum); Cloud & Product Development (AWS, Azure, Google Cloud, Docker, FastAPI, Streamlit, GitHub Actions); ML & Evaluation (Scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, CNNs, LSTMs, time series, recommendation systems, evaluation); Spoken Languages (French native, English native, Japanese business); NLP & LLM (OpenAI, Anthropic, Gemini, prompt engineering, tool calling, agents, Huggingface, spaCy, fine-tuning, RAG, vLLM); Vision & Speech (OCR, Whisper, text-to-speech, Nova Sonic)" width="100%">
 </p>
 
-## 💌 Let's Build Something Together  
+## 💌 Let's Talk  
 
-Got an LLM project that needs solid engineering and someone to steer it? I'd love to hear about it.  
+I design and ship LLM systems from requirements to evaluation, and I'm always glad to compare notes on spec-driven, eval-driven delivery. If your team is working on something similar, feel free to get in touch.  
 
 [LinkedIn](https://www.linkedin.com/in/jack-dryvers) | [Email](mailto:j.dryvers@proton.me)  
