@@ -1,11 +1,5 @@
 # Hi, I'm Jack 👋    
 
-## 🎯 Current Scope  
-
-<p align="center">
-  <img src="toolbox.svg" alt="Current scope: Code (Python, SQL); Solution Design (architecture, security, Terraform, Scrum); Cloud & Product Development (AWS, Azure, Google Cloud, Docker, FastAPI, Streamlit, GitHub Actions); ML & Evaluation (Scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, CNNs, LSTMs, time series, recommendation systems, evaluation); Spoken Languages (French native, English native, Japanese business); NLP & LLM (OpenAI, Anthropic, Gemini, prompt engineering, tool calling, agents, Huggingface, spaCy, fine-tuning, RAG, vLLM); Vision & Speech (OCR, Whisper, text-to-speech, Nova Sonic)" width="100%">
-</p>
-
 ## 🔥 Highlights  
 
 - **📩 Gibo (NLP):** Developed a message classifier using TF-IDF and active learning, achieving **80%+ accuracy** with minimal user input.  
@@ -23,6 +17,12 @@
   - Python 🐍, SQL 📊, BigQuery, Pandas 🐼, NumPy, Matplotlib 📈, Scikit-learn, TensorFlow, Keras, Google Cloud Platform ☁️, Docker 🐳, Streamlit  
 - **🎓 Master’s in Microelectronic Systems and Architectures** – CPE Lyon, France (Sep 2013)  
 - **🎓 Bachelor’s in Electronics, Telecommunications, and Computer Science** – CPE Lyon, France (Sep 2010)  
+
+## 🛠️ Tech Stack  
+
+<p align="center">
+  <img src="toolbox.svg" alt="Tech stack: Code (Python, SQL); Solution Design (architecture, security, Terraform, Scrum); Cloud & Product Development (AWS, Azure, Google Cloud, Docker, FastAPI, Streamlit, GitHub Actions); ML & Evaluation (Scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, CNNs, LSTMs, time series, recommendation systems, evaluation); Spoken Languages (French native, English native, Japanese business); NLP & LLM (OpenAI, Anthropic, Gemini, prompt engineering, tool calling, agents, Huggingface, spaCy, fine-tuning, RAG, vLLM); Vision & Speech (OCR, Whisper, text-to-speech, Nova Sonic)" width="100%">
+</p>
 
 ## Feel Free to Reach Out!  
 [LinkedIn](https://www.linkedin.com/in/jack-dryvers) | [Email](mailto:j.dryvers@proton.me)  
