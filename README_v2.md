@@ -1,4 +1,4 @@
-# Hi, I'm Jack 🙇🏻 Engineer who can also run the project  
+# Hi, I'm Jack <img src="bow.svg" height="40" alt="🙇🏻"> Engineer who can also run the project  
 
 *8 years leading teams in Japan, now building LLM systems.*  
 
