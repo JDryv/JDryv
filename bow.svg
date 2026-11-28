@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="88" viewBox="34 28 80 88" role="img" aria-label="Person bowing politely while standing">
+  <!-- back leg + shoe -->
+  <line x1="56" y1="70" x2="56" y2="104" stroke="#1F2A4D" stroke-width="11" stroke-linecap="round"/>
+  <rect x="50" y="103" width="22" height="9" rx="4.5" fill="#15151C"/>
+  <!-- front leg + shoe -->
+  <line x1="46" y1="70" x2="46" y2="104" stroke="#2B3A67" stroke-width="11" stroke-linecap="round"/>
+  <rect x="40" y="103" width="22" height="9" rx="4.5" fill="#15151C"/>
+  <!-- torso bent forward from the hips, about 45 degrees -->
+  <line x1="49" y1="69" x2="79" y2="41" stroke="#2B3A67" stroke-width="21" stroke-linecap="round"/>
+  <!-- arm hanging down with hand at the thigh -->
+  <line x1="76" y1="44" x2="64" y2="76" stroke="#3A4C82" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="63" cy="79" r="4.8" fill="#F6D7C3"/>
+  <!-- head, lowered -->
+  <circle cx="95" cy="49" r="12" fill="#2A2320"/>
+  <circle cx="98" cy="52" r="9.2" fill="#F6D7C3"/>
+  <!-- closed, respectful eye -->
+  <path d="M99 52 q2.4 1.8 4.6 0" fill="none" stroke="#5B3A2E" stroke-width="1.4" stroke-linecap="round"/>
+</svg>
