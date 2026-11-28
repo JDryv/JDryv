@@ -136,8 +136,11 @@
 - **📚 HelpMePublish:** Built a journal prediction tool using Transformers, embeddings, and cosine similarities.  
 - **🏢 Tokyo Global Gateway:** Managed and processed large datasets for recruitment, attendance tracking, and performance review.  
 
-## 🎓 I'm Proud of Having Graduated From  
+## 🎓 Diplomas & Certifications  
 
+- **🏅 Anthropic Certifications** – CCAR-F, CCAR-P, CCAO-F, CCDV-F (Sep 2026 - Nov 2026)  
+- **🟩 NVIDIA-Certified Associate: Generative AI LLMs** – NVIDIA (May 2026)  
+- **🔄 Professional Scrum Master I (PSM I)** – Scrum.org (Dec 2025)  
 - **📊 Data Science and AI Bootcamp** – Le Wagon, Tokyo (Mar 2024 - Sep 2024)  
   - Python 🐍, SQL 📊, BigQuery, Pandas 🐼, NumPy, Matplotlib 📈, Scikit-learn, TensorFlow, Keras, Google Cloud Platform ☁️, Docker 🐳, Streamlit  
 - **🎓 Master’s in Microelectronic Systems and Architectures** – CPE Lyon, France (Sep 2013)  
