@@ -2,9 +2,9 @@
 
 ## 🚀 Stuff I Do  
 
-- **💻 Programming:** Python 🐍, SQL 📊, TypeScript, pytest  
-- **🤖 Machine Learning:** Scikit-learn, TensorFlow, Keras, Transformers  
-- **📝 NLP & LLM:** OpenAI, Anthropic, Gemini and Amazon Nova Sonic APIs, prompt engineering, tool calling, Huggingface 🤗, spaCy, fine-tuning, embeddings, RAG, vLLM, OCR  
+- **💻 Programming:** Python 🐍, SQL 📊  
+- **🤖 Machine Learning:** Scikit-learn (pipelines, custom transformers, hyperparameter tuning, feature selection), Random Forest, Gradient Boosting, XGBoost, TensorFlow, Keras, PyTorch, CNNs and transfer learning, RNNs and LSTMs, time series forecasting (ARIMA, SARIMA), recommender systems, synthetic data  
+- **📝 NLP & LLM:** OpenAI, Anthropic, Gemini and Amazon Nova Sonic APIs, prompt engineering, structured outputs, tool calling, multi-agent workflows (CrewAI), Huggingface 🤗, spaCy, fine-tuning, sentence embeddings and contrastive fine-tuning, RAG (hybrid BM25 + embeddings, cross-encoder reranking, vector search), vLLM, OCR and document parsing (PaddleOCR, Docling), speech recognition (Whisper), text-to-speech  
 - **📏 Evaluation:** precision, recall, F1, Hit Rate@K, p50/p95 latency, BLEU, character error rate, benchmark reports  
 - **🧩 Solution Design:** LLM, RAG and speech architecture, security (Cognito, IAM, KMS), Terraform, Scrum  
 - **☁️ Cloud & Product Development:** AWS ☁️ (Bedrock AgentCore, Lambda, API Gateway), Azure (AI Search, OpenAI, Functions), Google Cloud Platform 🌍 (BigQuery, Airflow), Docker 🐳, FastAPI, Streamlit, GitHub Actions  
