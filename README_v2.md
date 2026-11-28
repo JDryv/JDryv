@@ -2,7 +2,7 @@
 
 ## 🚀 Stuff I Do  
 
-- **💻 Programming:** Python 🐍, SQL 📊, TypeScript, Git 🔧, Pandas 🐼, NumPy, pytest, Jupyter Notebook 📓  
+- **💻 Programming:** Python 🐍, SQL 📊, TypeScript, pytest  
 - **🤖 Machine Learning:** Scikit-learn, TensorFlow, Keras, Transformers  
 - **📝 NLP & LLM:** OpenAI, Anthropic, Gemini and Amazon Nova Sonic APIs, prompt engineering, tool calling, Huggingface 🤗, spaCy, fine-tuning, embeddings, RAG, vLLM, OCR  
 - **📏 Evaluation:** precision, recall, F1, Hit Rate@K, p50/p95 latency, BLEU, character error rate, benchmark reports  
