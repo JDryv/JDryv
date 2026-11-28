@@ -2,12 +2,11 @@
 
 *8 years leading teams in Japan, now building LLM systems with AI spec-driven, eval-driven workflows.*  
 
-## 🔥 Highlights  
+## 🔥 Pending open source releases  
 
-- **🎙️ Hands-free voice assistant:** On-device wake phrase, then speech-to-speech with Amazon Nova Sonic on AgentCore. Terraform-managed Cognito, API Gateway, Lambda and KMS. Status reported as verified, not verified and not built.  
+- **🎙️ PAS, Personal assistant:** On-device wake phrase, then speech-to-speech with Amazon Nova Sonic on AgentCore. Terraform-managed Cognito, API Gateway, Lambda and KMS. Status reported as verified, not verified and not built.  
 - **🌐 Live screen translator:** Local OCR (PaddleOCR) and offline machine translation (argos-translate, CTranslate2) over a desktop screen capture.  
 - **🗂️ Deckgen:** LLM, text-to-speech and image pipeline that builds flashcards with Anki export, plus CEFR level classification with gpt-5 evaluated across three model sizes.  
-- **🖥️ A10 VM:** LLM served on an Azure A10 GPU VM with vLLM, plus OCR-to-Markdown RAG on Azure AI Search with a FastAPI and Streamlit chat app. Documented with implementation guides and known-limitations records.  
 
 ## 🛠️ Tech Stack  
 
