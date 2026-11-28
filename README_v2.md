@@ -1,16 +1,10 @@
 # Hi, I'm Jack 👋    
 
-## 🧰 My Toolbox  
+## 🎯 Current Scope  
 
 <p align="center">
-  <img src="toolbox.svg" alt="Toolbox: Code (Python, SQL); ML & Evaluation (Scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, CNNs, LSTMs, time series, recommendation systems, Evaluation); NLP & LLM (OpenAI, Anthropic, Gemini, prompt engineering, tool calling, agents, Huggingface, spaCy, fine-tuning, RAG, vLLM); Vision & Speech (OCR, Whisper, text-to-speech, Nova Sonic); Solution Design (architecture, security, Terraform, Scrum); Cloud & Product Development (AWS, Azure, Google Cloud, Docker, FastAPI, Streamlit, GitHub Actions)" width="100%">
+  <img src="toolbox.svg" alt="Current scope: Code (Python, SQL); Solution Design (architecture, security, Terraform, Scrum); Cloud & Product Development (AWS, Azure, Google Cloud, Docker, FastAPI, Streamlit, GitHub Actions); ML & Evaluation (Scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, CNNs, LSTMs, time series, recommendation systems, evaluation); Spoken Languages (French native, English native, Japanese business); NLP & LLM (OpenAI, Anthropic, Gemini, prompt engineering, tool calling, agents, Huggingface, spaCy, fine-tuning, RAG, vLLM); Vision & Speech (OCR, Whisper, text-to-speech, Nova Sonic)" width="100%">
 </p>
-
-## 🌍 Languages
-
-- 🇫🇷 French (native)  
-- 🇬🇧 English (native)  
-- 🇯🇵 Japanese (business)  
 
 ## 🔥 Highlights  
 
